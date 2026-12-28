@@ -194,7 +194,7 @@ roadie build --dev
 
 | Service | URL | Notes |
 |---|---|---|
-| SonarQube | `http://localhost:1969` | Login: `admin` / `My@mpGoesTo11` |
+| SonarQube | `https://sonarqube.weyland.lab` | Lab login. Scans use `SONAR_TOKEN` from `scripts/.env` (template: `scripts/.env.example`) |
 | Woodpecker | `http://localhost:1984` | GitHub login |
 
 ### Running a scan
